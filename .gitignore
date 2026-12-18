@@ -1,0 +1,16 @@
+.pio/
+.vscode/
+managed_components/
+build/
+sdkconfig
+sdkconfig.*
+!sdkconfig.defaults
+*.local.h
+secrets.h
+.env
+.env.*
+*.pem
+*.key
+*.log
+.DS_Store
+__pycache__/
